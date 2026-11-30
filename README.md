@@ -1,4 +1,4 @@
-# data-integration-s3-cross-account-replication
+# data-integration-obs-cross-account-replication
 
 [![Status](https://img.shields.io/badge/Status-Incubating-blue)]()
 [![Huawei Cloud](https://img.shields.io/badge/Huawei%20Cloud-Samples-red)]()
